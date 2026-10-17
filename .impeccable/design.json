@@ -1,0 +1,29 @@
+{
+  "name": "Dynamic Geek",
+  "version": 1,
+  "tokens": {
+    "color": {
+      "ink": "#102A29",
+      "accent": "#385928",
+      "accentHover": "#264A36",
+      "pale": "#E6EDE8",
+      "white": "#ffffff",
+      "line": "#C9D5CB",
+      "muted": "#4A6058",
+      "lime": "#E3E87A",
+      "paper": "#F5F7F3",
+      "sage": "#C9DCCF"
+    },
+    "font": {
+      "family": "Manrope Variable",
+      "source": "@fontsource-variable/manrope"
+    },
+    "radius": {
+      "control": "0px",
+      "panel": "0px"
+    }
+  }
+}
+
+
+

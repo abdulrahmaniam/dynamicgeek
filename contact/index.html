@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102A29">
+  <meta name="description" content="Tell Dynamic Geek about your software product, custom application, or website project.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contact — Dynamic Geek">
+  <meta property="og:description" content="Tell Dynamic Geek about your software product, custom application, or website project.">
+  <title>Contact — Dynamic Geek</title>
+  <link rel="icon" type="image/png" href="/assets/dynamic-geek-mark.png">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/script.js"></script>
+  <script type="module" src="/contact.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell nav-shell">
+      <a class="brand" href="/" aria-label="Dynamic Geek home"><span class="brand-mark"><img src="/assets/dynamic-geek-mark.png" width="40" height="40" alt=""></span><span>Dynamic<span>Geek</span></span></a>
+      <nav class="main-nav" id="mobile-nav" aria-label="Main navigation">
+        <a href="/work/">Work</a><a href="/services/">Services</a><a href="/studio/">Studio</a>
+        <a class="nav-cta" href="/contact/" aria-current="page">Discuss a project</a>
+      </nav>
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><span></span><span></span></button>
+    </div>
+  </header>
+  <main id="main"><section class="page-hero"><div class="shell"><h1>Tell us what you want to build.</h1><p>A product idea, a custom tool, or a website. Share what it needs to do and who it is for.</p></div></section>
+  <section class="contact-section shell section"><aside class="contact-aside"><h2>Start with the essentials.</h2><p>A short note is enough to begin. You can also email us directly:</p><a href="mailto:info@dynamicgeek.net">info@dynamicgeek.net</a></aside>
+  <form class="contact-form" id="contact-form" novalidate>
+    <p class="form-delivery" id="form-delivery">Your inquiry will be sent directly to Dynamic Geek.</p>
+    <div class="form-pair"><div class="form-row"><label for="name">Your name <span aria-hidden="true">*</span></label><input id="name" name="name" autocomplete="name" maxlength="100" required></div><div class="form-row"><label for="email">Email address <span aria-hidden="true">*</span></label><input id="email" name="email" type="email" autocomplete="email" maxlength="254" spellcheck="false" required></div></div>
+    <div class="form-row"><label for="business">Company or organisation <span class="optional">Optional</span></label><input id="business" name="business_name" autocomplete="organization" maxlength="150"></div>
+    <div class="form-row"><label for="service">What are you looking to build?</label><select id="service" name="service"><option value="Software or product idea">A software product or custom app</option><option value="Something else">A tool or something else</option><option value="Website for my business">A website or digital presence</option><option value="Website refresh">Improve an existing website</option></select></div>
+    <div class="form-row"><label for="message">Tell us about it <span aria-hidden="true">*</span></label><textarea id="message" name="message" rows="5" minlength="12" maxlength="4000" required placeholder="For example, a tool to track requests for our team…"></textarea><span class="field-hint">Please don’t include passwords or payment details.</span></div>
+    <div class="honeypot" aria-hidden="true"><label for="website">Leave this field empty</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
+    <button class="button button-primary submit-button" type="submit">Send inquiry</button><p class="form-status" id="form-status" role="status" aria-live="polite">Your details will only be used to reply to your inquiry.</p>
+  </form></section></main>
+  <footer class="site-footer">
+    <div class="shell footer-main"><div><a class="footer-brand" href="/"><img src="/assets/dynamic-geek-mark.png" width="42" height="42" alt=""><span>DynamicGeek</span></a><p>Digital products and custom software.</p></div><div class="footer-nav"><a href="/work/">Work</a><a href="/services/">Services</a><a href="/studio/">Studio</a><a href="/contact/">Contact</a></div><div class="footer-contact"><span>Have a project in mind?</span><a href="mailto:info@dynamicgeek.net">info@dynamicgeek.net</a></div></div>
+    <div class="shell footer-base"><span>© <span id="year">2026</span> Dynamic Geek</span><span>Independent software studio · Pakistan</span></div>
+  </footer>
+</body>
+</html>
+
+
+
